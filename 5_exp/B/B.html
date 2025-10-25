@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Full Background Image with Watermark Effect</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 2rem;
+  color: white;
+  position: relative;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("image_1.jpg"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.3; 
+  z-index: -1; 
+}
+h1 {
+  background: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+p {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 10px;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+  <h1>Title fixed Background Image</h1>
+  <p>
+    This example demonstrates how to set an image as the background of the whole page,
+    and fade it like a watermark behind the text.
+  </p>
+  <p style="height: 1200px;">
+    Scroll down to see that the watermark background image remains in place
+    while the page content moves.
+  </p>
+</body>
+</html>

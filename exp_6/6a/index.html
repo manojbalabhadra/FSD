@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internal and External JavaScript Example</title>
+    <script src="script.js"></script>
+    <script>
+        function internalFunction() {
+            alert("Hello from Internal JavaScript!");
+        }
+        window.onload = function () {
+            internalFunction();
+            externalFunction();
+        };
+    </script>
+</head>
+<body>
+    <h1>JavaScript Demo</h1>
+    <button onclick="internalFunction()">Call Internal JS</button>
+    <button onclick="externalFunction()">Call External JS</button>
+</body>
+</html>

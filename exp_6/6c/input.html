@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Input Methods</title>
+</head>
+<body>
+
+<h3>1. Taking Input using prompt()</h3>
+<button onclick="takePrompt()">Click for Prompt Input</button>
+
+<h3>2. Taking Input using confirm()</h3>
+<button onclick="takeConfirm()">Click for Confirm</button>
+
+<h3>3. Taking Input using HTML Form</h3>
+<form onsubmit="return takeForm()">
+    Enter your name: <input type="text" id="username">
+    <input type="submit" value="Submit">
+</form>
+
+<script>
+    // Method 1: prompt()
+    function takePrompt() {
+        let name = prompt("Enter your name:");
+        alert("You entered: " + name);
+    }
+
+    // Method 2: confirm()
+    function takeConfirm() {
+        let answer = confirm("Are you sure you want to continue?");
+        alert("Your answer: " + answer);
+    }
+
+    // Method 3: HTML Form
+    function takeForm() {
+        let user = document.getElementById("username").value;
+        alert("Form Input: " + user);
+        return false; // prevents page reload
+    }
+</script>
+
+</body>
+</html>
